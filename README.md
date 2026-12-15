@@ -137,6 +137,7 @@ A curated list of awesome Apache Iceberg resources, libraries, tools, and learni
 - [AWS CloudWatch for Iceberg](https://github.com/aws-samples/monitoring-apache-iceberg-table-metadata-layer) - Time-series metrics collection from Iceberg metadata with EventBridge triggers, Lambda functions, and dashboard templates. Open source sample + AWS service.
 - [Monte Carlo](https://www.montecarlodata.com/) - Full observability platform with automatic anomaly detection, data freshness/volume/schema monitoring, and integration with Slack/PagerDuty/Jira. Commercial.
 - [Dremio Arctic](https://www.dremio.com/) - Automatic table optimization monitoring, branch/tag health tracking, and query performance metrics with Git-like version control observability. Commercial.
+- [IceGraph](https://github.com/YanivZalach/IceGraph) - Read-only debugger that shows Iceberg table metadata, snapshots, manifests, and data and delete files as an interactive graph, with Spark Connect, DuckDB, and PyIceberg backends and support for format versions 1, 2, and 3. Open source (Apache 2.0).
 
 ## Table Maintenance
 
